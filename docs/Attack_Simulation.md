@@ -99,7 +99,7 @@ We will simulate 4 primary techniques:
     </td>
     <td align="center" width="50%">
       <img src="../media/images/section1/T1003.001-EV-2.png" width="100%"><br>
-      <i>Sysmon Event ID 1 recording the ProcDump tool dumping LSASS memory</i>
+      <i>Sysmon Event ID 10 recording the ProcDump tool accessing LSASS memory</i>
     </td>
   </tr>
 </table>
