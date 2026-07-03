@@ -58,6 +58,7 @@ To meet the above principle, the IR team utilized **CDIR-Collector**. This is a 
 The core data collected includes:
 
 **Windows Event Logs:** `Security.evtx`, `System.evtx`, `PowerShell/Operational.evtx`, `Sysmon/Operational.evtx`.
+
 **Registry Hives:** `NTUSER.dat`, `SOFTWARE`, `SYSTEM`, `Amcache.hve`.
 
 <div align="center">
